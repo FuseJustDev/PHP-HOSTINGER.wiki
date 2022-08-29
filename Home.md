@@ -5,3 +5,6 @@ Welcome to the PHP-HOSTINGER wiki!
 [What i can do with config.txt](https://github.com/FuseJustDev/PHP-HOSTINGER/wiki/All-Command-of-PHP-HOSTINGER)
 
 # Setting Up PHP HOSTINGER on Windows
+**Requirements:**
+* PHP
+* Node JS
