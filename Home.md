@@ -4,4 +4,4 @@ Welcome to the PHP-HOSTINGER wiki!
 [All Command of PHP-HOSTINGER](https://github.com/FuseJustDev/PHP-HOSTINGER/wiki/All-Command-of-PHP-HOSTINGER)
 [What i can do with config.txt](https://github.com/FuseJustDev/PHP-HOSTINGER/wiki/All-Command-of-PHP-HOSTINGER)
 
-# Test Guy
+# Setting Up PHP HOSTINGER on Windows
